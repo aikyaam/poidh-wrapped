@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>poidh Wrapped 2026</title>
+<meta name="description" content="Your year on poidh, wrapped: bounties posted, claims won, ETH in and out. Pics or it didn't happen.">
+<meta property="og:title" content="poidh Wrapped 2026">
+<meta property="og:description" content="Your year of bounties, claims and onchain proof — wrapped.">
+<meta property="og:image" content="https://aikyaam.github.io/poidh-wrapped/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="poidh Wrapped 2026">
+<meta name="twitter:description" content="Your year of bounties, claims and onchain proof — wrapped.">
+<meta name="twitter:image" content="https://aikyaam.github.io/poidh-wrapped/og.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📸</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header class="hero">
+    <p class="kicker">pics or it didn't happen</p>
+    <h1><span class="brand">poidh</span> Wrapped <span class="year">2026</span></h1>
+    <p class="sub">Your year of bounties, claims and onchain proof.</p>
+  </header>
+
+  <form id="lookup" autocomplete="off">
+    <label class="sr-only" for="who">Wallet address or ENS name</label>
+    <input id="who" name="who" placeholder="0x… or vitalik.eth" spellcheck="false" autocapitalize="off">
+    <button type="submit">Wrap me</button>
+  </form>
+  <p id="status" class="status" role="status"></p>
+
+  <section id="result" class="result" hidden aria-live="polite"></section>
+
+  <section class="examples">
+    <p>Try one:</p>
+    <button class="chip" data-address="0x4123282cf01ff00d31ce2834863dd266a2fe6806">geesmike</button>
+    <button class="chip" data-address="vitalik.eth">vitalik.eth</button>
+  </section>
+</main>
+
+<footer>
+  <p>
+    Built for <a href="https://poidh.xyz/base/bounty/1592" target="_blank" rel="noopener">poidh bounty #1592</a>
+    · <a href="https://github.com/aikyaam/poidh-wrapped" target="_blank" rel="noopener">open source</a>
+    · read-only, no wallet connection, no signing.
+  </p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
